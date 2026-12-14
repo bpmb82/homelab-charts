@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   bazarr:
   - apiVersion: v2
+    appVersion: 1.6.3
+    created: "2026-12-14T22:09:22.917609863Z"
+    description: A Helm chart for Kubernetes
+    digest: 75a7b6e05d321ababc66b78b6dd6b20d897c3c8dce2ce5d7e34678466b4b00df
+    name: bazarr
+    type: application
+    urls:
+    - https://github.com/bpmb82/homelab-charts/releases/download/bazarr-1.0.8/bazarr-1.0.8.tgz
+    version: 1.0.8
+  - apiVersion: v2
     appVersion: 1.6.2
     created: "2026-09-26T09:46:26.889548771Z"
     description: A Helm chart for Kubernetes
@@ -1139,6 +1149,16 @@ entries:
     version: 0.1.0
   sabnzbd:
   - apiVersion: v2
+    appVersion: version-5.2.0
+    created: "2026-12-14T22:09:23.126069766Z"
+    description: A Helm chart for Kubernetes
+    digest: f7fe78434b42bda8ffe67fdcec18ae0a37c8dcf3af8f62176b1236203c0a7f2e
+    name: sabnzbd
+    type: application
+    urls:
+    - https://github.com/bpmb82/homelab-charts/releases/download/sabnzbd-0.3.1/sabnzbd-0.3.1.tgz
+    version: 0.3.1
+  - apiVersion: v2
     appVersion: version-5.1.3
     created: "2026-10-10T11:52:37.823912462Z"
     description: A Helm chart for Kubernetes
@@ -1711,4 +1731,4 @@ entries:
     urls:
     - https://github.com/bpmb82/homelab-charts/releases/download/sonarr-0.1.0/sonarr-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-12T20:30:48.14778363Z"
+generated: "2026-12-14T22:09:23.126295862Z"
