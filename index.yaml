@@ -114,6 +114,16 @@ entries:
     version: 1.0.1
   homeassistant:
   - apiVersion: v2
+    appVersion: 2026.12.4
+    created: "2026-12-29T13:24:01.179143244Z"
+    description: A Helm chart for Kubernetes
+    digest: 53eeaf959d5f0affe916e364341025b6be74be3168f6e0c5fc1fbd586746e962
+    name: homeassistant
+    type: application
+    urls:
+    - https://github.com/bpmb82/homelab-charts/releases/download/homeassistant-0.6.8/homeassistant-0.6.8.tgz
+    version: 0.6.8
+  - apiVersion: v2
     appVersion: 2026.12.3
     created: "2026-12-21T12:46:57.237637762Z"
     description: A Helm chart for Kubernetes
@@ -1751,4 +1761,4 @@ entries:
     urls:
     - https://github.com/bpmb82/homelab-charts/releases/download/sonarr-0.1.0/sonarr-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-21T12:46:57.237959793Z"
+generated: "2026-12-29T13:24:01.179552194Z"
