@@ -1179,6 +1179,16 @@ entries:
     version: 0.1.0
   sabnzbd:
   - apiVersion: v2
+    appVersion: version-5.2.1
+    created: "2026-12-30T12:38:49.977709637Z"
+    description: A Helm chart for Kubernetes
+    digest: 8321016e69001120aaa19cf88e88952282f2623b7d3251cd8b16b8c1220e5efc
+    name: sabnzbd
+    type: application
+    urls:
+    - https://github.com/bpmb82/homelab-charts/releases/download/sabnzbd-0.3.2/sabnzbd-0.3.2.tgz
+    version: 0.3.2
+  - apiVersion: v2
     appVersion: version-5.2.0
     created: "2026-12-14T22:09:23.126069766Z"
     description: A Helm chart for Kubernetes
@@ -1761,4 +1771,4 @@ entries:
     urls:
     - https://github.com/bpmb82/homelab-charts/releases/download/sonarr-0.1.0/sonarr-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-29T13:24:01.179552194Z"
+generated: "2026-12-30T12:38:49.978071605Z"
